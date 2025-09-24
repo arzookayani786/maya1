@@ -1,0 +1,5 @@
+// creating a cube 
+string $cube[] = `polyCube -w 2 -h 5 -d 6 -sx 1 -sy 1 -sz 1 -ax 0 1 0 -cuv 4 -ch 1`;
+select $cube;
+move 0 1 0;
+rename $cube[0] "mycube";
